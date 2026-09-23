@@ -88,7 +88,7 @@ Expected: several matching lines.
 - [ ] **Step 3: Commit**
 
 ```bash
-cd /c/Users/javan/Documents/Connor-AI/morley-solutions && git add styles.css && git -c user.name="Connor Morley" -c user.email="cmorleytechservices@gmail.com" commit -m "Add filter tab styles"
+cd /c/Users/javan/Documents/Connor-AI$101-Projects/morley-solutions && git add styles.css && git -c user.name="Connor Morley" -c user.email="cmorleytechservices@gmail.com" commit -m "Add filter tab styles"
 ```
 
 ---

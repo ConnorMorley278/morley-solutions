@@ -38,7 +38,7 @@ The `logo-export/` folder is not part of the served site but lives in the same r
 
 ## Working directory
 
-All commands assume cwd is `C:\Users\javan\Documents\Connor-AI\morley-solutions` (Windows Git Bash syntax shown). Use absolute paths where shown.
+All commands assume cwd is `C:\Users\javan\Documents\Connor-AI$101-Projects\morley-solutions` (Windows Git Bash syntax shown). Use absolute paths where shown.
 
 ---
 

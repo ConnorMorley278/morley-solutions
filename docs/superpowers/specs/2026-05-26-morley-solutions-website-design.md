@@ -113,7 +113,7 @@ Top-to-bottom, all in `index.html`:
 
 ## Deployment steps (summary — full sequence will be in the implementation plan)
 
-1. Create local project folder `Documents/Connor-AI/morley-solutions/` (already exists).
+1. Create local project folder `Documents/Connor-AI$101-Projects/morley-solutions/` (already exists).
 2. Author the files listed above.
 3. `git init`, initial commit on `main`.
 4. `gh repo create ConnorMorley278/morley-solutions --public --source=. --push`.
