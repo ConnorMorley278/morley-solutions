@@ -1,3 +1,4 @@
 .superpowers/
 logo-export/r-*.html
 logo-export/build_pngs.py
+.DS_Store
