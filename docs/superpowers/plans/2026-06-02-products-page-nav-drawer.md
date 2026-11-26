@@ -539,7 +539,7 @@ Expected: working tree clean, all task commits present.
 
 - [ ] **Step 2: Temporarily remove deny rules from settings.json**
 
-Edit `C:\Users\javan\.claude\settings.json` — remove these four lines from the `"deny"` array:
+Edit `/Users/connor/.claude/settings.json` — remove these four lines from the `"deny"` array:
 ```json
 "Bash(git push * main*)",
 "Bash(git push * master*)",
@@ -569,7 +569,7 @@ To https://github.com/ConnorMorley278/morley-solutions.git
 
 - [ ] **Step 5: Restore deny rules and hooks**
 
-Edit `C:\Users\javan\.claude\settings.json` — add the four lines back to the `"deny"` array:
+Edit `/Users/connor/.claude/settings.json` — add the four lines back to the `"deny"` array:
 ```json
 "Bash(git push * main*)",
 "Bash(git push * master*)",

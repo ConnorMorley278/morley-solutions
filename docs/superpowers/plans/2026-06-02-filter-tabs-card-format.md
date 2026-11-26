@@ -22,7 +22,7 @@ morley-solutions/
 ```
 
 **Push procedure** (same as all previous deploys):
-1. Edit `C:\Users\javan\.claude\settings.json` — remove four `git push * main*` deny rules
+1. Edit `/Users/connor/.claude/settings.json` — remove four `git push * main*` deny rules
 2. `git config core.hooksPath /dev/null`
 3. `git push origin main`
 4. `git config --unset core.hooksPath`
@@ -88,7 +88,7 @@ Expected: several matching lines.
 - [ ] **Step 3: Commit**
 
 ```bash
-cd /c/Users/javan/Documents/Connor-AI$101-Projects/morley-solutions && git add styles.css && git -c user.name="Connor Morley" -c user.email="cmorleytechservices@gmail.com" commit -m "Add filter tab styles"
+cd /c/Users/javan/Documents/Connor-AI\01-Projects/morley-solutions && git add styles.css && git -c user.name="Connor Morley" -c user.email="cmorleytechservices@gmail.com" commit -m "Add filter tab styles"
 ```
 
 ---
@@ -303,7 +303,7 @@ git status && git log --oneline -5
 ```
 Expected: working tree clean, 3 new commits since last push.
 
-- [ ] **Step 2: Remove deny rules from `C:\Users\javan\.claude\settings.json`**
+- [ ] **Step 2: Remove deny rules from `/Users/connor/.claude/settings.json`**
 
 Remove these four lines from the `"deny"` array:
 ```
